@@ -98,182 +98,163 @@
 
 <!-- ═══════════════ ENGLISH ═══════════════ -->
 <div id="en" class="lang-section active">
-  <p class="effective-date">Effective Date: April 4, 2026</p>
+  <p class="effective-date">Effective Date: October 21, 2026</p>
 
   <h2>1. Introduction</h2>
-  <p>Piano Master ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains what information we collect, how we use it, and your rights regarding that information.</p>
+  <p>Piano Master ("we", "our", or "the app") respects your privacy. This Privacy Policy explains what information the app handles, where it is kept, and the choices you have.</p>
+  <p><strong>In short: Piano Master does not collect your personal information. Everything the app stores stays on your device and is never uploaded to any server.</strong></p>
 
-  <h2>2. Information We Collect</h2>
-  <p><strong>Information you provide:</strong></p>
+  <h2>2. Information Stored on Your Device</h2>
+  <p>There is no account and no sign-in. To show your progress, the app keeps the following <em>only on your device</em>, in the app's private storage:</p>
   <ul>
-    <li><strong>Account data (optional):</strong> If you choose to sign in with Google, we receive your Google account email address and display name via Firebase Authentication.</li>
+    <li><strong>Learning progress:</strong> lessons completed, song scores and stars, points, achievements and your practice streak.</li>
+    <li><strong>Practice time records:</strong> for each practice session, when it started, how long it lasted, and which lesson or song it was. These are used to show your practice time and weekly chart on the Progress page.</li>
+    <li><strong>Settings:</strong> theme, language, volume and similar preferences.</li>
   </ul>
-  <p><strong>Information collected automatically:</strong></p>
-  <ul>
-    <li><strong>Local progress data:</strong> Practice sessions, lesson completions, song scores, achievement status, and settings are stored <em>locally on your device</em> using Hive (an embedded key-value store). This data never leaves your device unless you sign in.</li>
-    <li><strong>Microphone audio (pitch detection only):</strong> When you use the Pitch Detection feature, your device's microphone captures audio in real time to detect musical notes. <strong>Audio is processed entirely on-device and is never recorded, stored, or transmitted.</strong></li>
-  </ul>
-  <p><strong>Crash reports &amp; analytics:</strong> We do not currently use third-party analytics or crash reporting SDKs. Firebase Crashlytics may be added in a future update; if so, this policy will be updated.</p>
+  <p>This data is never sent to us or to anyone else.</p>
 
-  <h2>3. How We Use Your Information</h2>
-  <ul>
-    <li>To save and restore your progress across app sessions (local storage).</li>
-    <li>To sync your progress across devices when you are signed in (cloud storage via Firestore).</li>
-    <li>To display your name on the in-app leaderboard if you opt in.</li>
-    <li>To detect musical pitch in real time — processing happens only on your device.</li>
-  </ul>
+  <h2>3. Microphone</h2>
+  <p>The microphone is used <strong>only while you use the Pitch Detection feature</strong>, to recognise the notes you play in real time. The audio is analysed on your device as it comes in and is <strong>never recorded, stored or transmitted</strong>. The app does not use the microphone anywhere else.</p>
 
   <h2>4. Data Sharing</h2>
-  <p>We <strong>do not sell, rent, or share</strong> your personal data with third parties except:</p>
+  <p>We <strong>do not sell, rent or share</strong> any data, and we receive none ourselves. The app contains no advertising, no analytics and no crash-reporting services.</p>
+  <p>If you choose to rate the app, the rating window is provided by Google Play and is covered by Google's Privacy Policy.</p>
+
+  <h2>5. Android System Backup</h2>
+  <p>If backup is turned on in your device's settings, Android may back up this app's data to <strong>your own Google account</strong> and restore it when you reinstall the app or move to a new phone. This is a feature of Android, controlled by your device settings; the backup belongs to your Google account and <strong>we cannot access it</strong>.</p>
+
+  <h2>6. Data Retention &amp; Deletion</h2>
+  <p>Your data stays on your device until you remove it. You can delete it at any time by clearing the app's data in your device settings or by uninstalling the app. Android backups can be managed or deleted in your device's backup settings and your Google account.</p>
+
+  <h2>7. Children's Privacy</h2>
+  <p>Piano Master is suitable for everyone, including children. Because the app does not collect personal information from anyone, it does not collect personal information from children.</p>
+
+  <h2>8. Permissions</h2>
   <ul>
-    <li><strong>Google Firebase:</strong> Authentication and Firestore services (only when you are signed in). Firebase is governed by Google's Privacy Policy.</li>
+    <li><strong>RECORD_AUDIO / Microphone:</strong> only for real-time pitch detection, as described above. Audio is never stored.</li>
+    <li><strong>INTERNET:</strong> only to open external links you tap, such as this Privacy Policy. The app does not upload any of your data.</li>
+    <li><strong>WAKE_LOCK:</strong> keeps the screen on during practice.</li>
+    <li><strong>VIBRATE:</strong> optional haptic feedback.</li>
   </ul>
 
-  <h2>5. Data Retention &amp; Deletion</h2>
-  <p>Local data is stored on your device and can be deleted by uninstalling the app or clearing app data in your device settings.</p>
-  <p>Cloud data (if signed in) can be deleted by contacting us at <a href="mailto:privacy@example.com">privacy@example.com</a>. We will process deletion requests within 30 days.</p>
+  <h2>9. Security</h2>
+  <p>Your data is kept in the app's private storage on your device, which other apps cannot access.</p>
 
-  <h2>6. Children's Privacy</h2>
-  <p>Piano Master is rated Everyone (3+) and does not knowingly collect personal information from children under 13. If a parent or guardian believes their child has provided us with personal information, please contact us.</p>
+  <h2>10. Changes to This Policy</h2>
+  <p>If the way the app handles data changes, we will update this Privacy Policy and its effective date before the change takes effect.</p>
 
-  <h2>7. Permissions</h2>
-  <ul>
-    <li><strong>RECORD_AUDIO / Microphone:</strong> Used solely for real-time pitch detection. Audio is never stored.</li>
-    <li><strong>INTERNET:</strong> Required for Google sign-in and Firestore sync (optional features).</li>
-    <li><strong>WAKE_LOCK:</strong> Prevents the screen from sleeping during active practice sessions.</li>
-    <li><strong>VIBRATE:</strong> Optional haptic feedback on key presses.</li>
-  </ul>
-
-  <h2>8. Security</h2>
-  <p>All cloud data is transmitted over HTTPS and stored in Google Firebase, which implements industry-standard security measures. Local data is stored in the app's private sandbox, inaccessible to other apps.</p>
-
-  <h2>9. Changes to This Policy</h2>
-  <p>We may update this Privacy Policy from time to time. The updated policy will be made available in the app and on our website. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
-
-  <h2>10. Contact Us</h2>
-  <p>For questions or requests regarding your privacy, contact:<br>
-  <a href="mailto:privacy@example.com">privacy@example.com</a></p>
+  <h2>11. Contact Us</h2>
+  <p>For any questions about your privacy, contact:<br>
+  <a href="mailto:caseyhuang6666@gmail.com">caseyhuang6666@gmail.com</a></p>
 </div>
 
 <!-- ═══════════════ 繁體中文 ═══════════════ -->
 <div id="zh" class="lang-section">
-  <p class="effective-date">生效日期：2026 年 4 月 4 日</p>
+  <p class="effective-date">生效日期：2026 年 10 月 21 日</p>
 
   <h2>1. 簡介</h2>
-  <p>Piano Master（「我們」或「本應用程式」）致力於保護您的隱私。本隱私政策說明我們收集哪些資訊、如何使用，以及您對這些資訊所擁有的權利。</p>
+  <p>Piano Master（「我們」或「本應用程式」）尊重您的隱私。本隱私權政策說明本應用程式會處理哪些資訊、存放在哪裡，以及您可以做的選擇。</p>
+  <p><strong>簡單來說：Piano Master 不會蒐集您的個人資料。本應用程式儲存的所有資料都只留在您的裝置上，絕不會上傳到任何伺服器。</strong></p>
 
-  <h2>2. 我們收集的資訊</h2>
-  <p><strong>您提供的資訊：</strong></p>
+  <h2>2. 儲存在您裝置上的資訊</h2>
+  <p>本應用程式沒有帳號，也不需要登入。為了顯示您的學習進度，以下資料<em>只會存放在您的裝置上</em>（本應用程式的私有儲存空間）：</p>
   <ul>
-    <li><strong>帳號資料（選用）：</strong>若您選擇以 Google 帳號登入，我們會透過 Firebase Authentication 取得您的 Google 電子郵件地址和顯示名稱。</li>
+    <li><strong>學習進度：</strong>已完成的課程、歌曲成績與星星、積分、成就和連續練習天數。</li>
+    <li><strong>練習時數紀錄：</strong>每一次練習的開始時間、持續時間，以及練習的是哪一堂課或哪一首歌。用來在「進度」頁顯示練習時數和每週圖表。</li>
+    <li><strong>設定：</strong>主題、語言、音量等偏好設定。</li>
   </ul>
-  <p><strong>自動收集的資訊：</strong></p>
-  <ul>
-    <li><strong>本地進度資料：</strong>練習記錄、課程完成狀態、歌曲分數、成就狀態及設定儲存於<em>您的裝置本機</em>（使用 Hive 資料庫）。除非您登入帳號，否則這些資料不會離開您的裝置。</li>
-    <li><strong>麥克風音訊（僅用於音高偵測）：</strong>使用音高偵測功能時，本 APP 會即時擷取麥克風音訊以偵測音符。<strong>音訊完全在裝置本機處理，絕不錄製、儲存或上傳。</strong></li>
-  </ul>
+  <p>這些資料絕不會傳送給我們或任何其他人。</p>
 
-  <h2>3. 我們如何使用您的資訊</h2>
-  <ul>
-    <li>在各次 APP 使用之間儲存和還原您的進度（本機儲存）。</li>
-    <li>登入後跨裝置同步您的進度（透過 Firestore 雲端儲存）。</li>
-    <li>若您選擇加入，在 APP 內排行榜顯示您的名稱。</li>
-    <li>即時偵測音高——處理完全在您的裝置上進行。</li>
-  </ul>
+  <h2>3. 麥克風</h2>
+  <p>麥克風<strong>只在您使用「音準偵測」功能時</strong>使用，用來即時辨識您彈奏的音。聲音在您的裝置上即時分析，<strong>絕不錄音、儲存或傳送</strong>。本應用程式的其他地方都不會使用麥克風。</p>
 
   <h2>4. 資料分享</h2>
-  <p>我們<strong>不會出售、出租或分享</strong>您的個人資料給第三方，除了：</p>
+  <p>我們<strong>不會出售、出租或分享</strong>任何資料，我們自己也不會收到任何資料。本應用程式沒有廣告、沒有分析工具，也沒有當機回報服務。</p>
+  <p>若您選擇為本應用程式評分，評分視窗由 Google Play 提供，並受 Google 隱私權政策規範。</p>
+
+  <h2>5. Android 系統備份</h2>
+  <p>若您在裝置設定中開啟了備份，Android 可能會把本應用程式的資料備份到<strong>您自己的 Google 帳戶</strong>，並在您重新安裝或換新手機時還原。這是 Android 系統的功能，由您的裝置設定控制；備份屬於您的 Google 帳戶，<strong>我們無法存取</strong>。</p>
+
+  <h2>6. 資料保留與刪除</h2>
+  <p>您的資料會一直留在裝置上，直到您刪除為止。您隨時可以在裝置設定中清除本應用程式的資料，或解除安裝本應用程式來刪除資料。Android 備份可以在裝置的備份設定和您的 Google 帳戶中管理或刪除。</p>
+
+  <h2>7. 兒童隱私</h2>
+  <p>Piano Master 適合所有年齡（包括兒童）使用。由於本應用程式不會向任何人蒐集個人資料，因此也不會蒐集兒童的個人資料。</p>
+
+  <h2>8. 權限說明</h2>
   <ul>
-    <li><strong>Google Firebase：</strong>Authentication 和 Firestore 服務（僅在您登入時使用）。Firebase 受 Google 隱私政策規範。</li>
+    <li><strong>RECORD_AUDIO／麥克風：</strong>僅用於即時音準偵測（如上所述），聲音絕不儲存。</li>
+    <li><strong>INTERNET：</strong>僅用於開啟您點選的外部連結（例如本隱私權政策）。本應用程式不會上傳您的任何資料。</li>
+    <li><strong>WAKE_LOCK：</strong>練習時讓螢幕保持開啟。</li>
+    <li><strong>VIBRATE：</strong>選用的震動回饋。</li>
   </ul>
 
-  <h2>5. 資料保留與刪除</h2>
-  <p>本機資料儲存在您的裝置上，可透過解除安裝 APP 或在裝置設定中清除 APP 資料來刪除。</p>
-  <p>雲端資料（若已登入）可透過聯絡 <a href="mailto:privacy@example.com">privacy@example.com</a> 申請刪除。我們將在 30 天內處理刪除請求。</p>
+  <h2>9. 安全性</h2>
+  <p>您的資料存放在裝置上本應用程式的私有儲存空間，其他應用程式無法存取。</p>
 
-  <h2>6. 兒童隱私</h2>
-  <p>Piano Master 的分級為「所有人（3歲以上）」，我們不會刻意收集 13 歲以下兒童的個人資訊。若家長或監護人認為其子女向我們提供了個人資訊，請聯繫我們。</p>
+  <h2>10. 政策變更</h2>
+  <p>若本應用程式處理資料的方式有所改變，我們會在變更生效前更新本隱私權政策及生效日期。</p>
 
-  <h2>7. 權限說明</h2>
-  <ul>
-    <li><strong>RECORD_AUDIO / 麥克風：</strong>僅用於即時音高偵測，音訊絕不儲存。</li>
-    <li><strong>INTERNET：</strong>Google 登入及 Firestore 同步（選用功能）所需。</li>
-    <li><strong>WAKE_LOCK：</strong>練習時防止螢幕自動關閉。</li>
-    <li><strong>VIBRATE：</strong>按鍵時的震動回饋（選用）。</li>
-  </ul>
-
-  <h2>8. 安全性</h2>
-  <p>所有雲端資料均透過 HTTPS 傳輸，並儲存在採用業界標準安全措施的 Google Firebase 中。本機資料儲存在 APP 的私有沙盒中，其他應用程式無法存取。</p>
-
-  <h2>9. 政策變更</h2>
-  <p>我們可能會不定期更新本隱私政策。更新後的政策將在 APP 內和我們的網站上公告。繼續使用本 APP 即表示接受更新後的政策。</p>
-
-  <h2>10. 聯絡我們</h2>
-  <p>如有任何隱私相關問題或請求，請聯絡：<br>
-  <a href="mailto:privacy@example.com">privacy@example.com</a></p>
+  <h2>11. 聯絡我們</h2>
+  <p>如有任何隱私相關問題，請聯絡：<br>
+  <a href="mailto:caseyhuang6666@gmail.com">caseyhuang6666@gmail.com</a></p>
 </div>
 
 <!-- ═══════════════ 简体中文 ═══════════════ -->
 <div id="zhcn" class="lang-section">
-  <p class="effective-date">生效日期：2026 年 4 月 4 日</p>
+  <p class="effective-date">生效日期：2026 年 10 月 21 日</p>
 
   <h2>1. 简介</h2>
-  <p>Piano Master（"我们"或"本应用"）致力于保护您的隐私。本隐私政策说明我们收集哪些信息、如何使用，以及您对这些信息所拥有的权利。</p>
+  <p>Piano Master（"我们"或"本应用"）尊重您的隐私。本隐私政策说明本应用会处理哪些信息、存放在哪里，以及您可以做的选择。</p>
+  <p><strong>简单来说：Piano Master 不会收集您的个人信息。本应用存储的所有数据都只留在您的设备上，绝不会上传到任何服务器。</strong></p>
 
-  <h2>2. 我们收集的信息</h2>
-  <p><strong>您提供的信息：</strong></p>
+  <h2>2. 存储在您设备上的信息</h2>
+  <p>本应用没有账号，也不需要登录。为了显示您的学习进度，以下数据<em>只会存放在您的设备上</em>（本应用的私有存储空间）：</p>
   <ul>
-    <li><strong>账号数据（可选）：</strong>若您选择以 Google 账号登录，我们会通过 Firebase Authentication 获取您的 Google 电子邮件地址和显示名称。</li>
+    <li><strong>学习进度：</strong>已完成的课程、歌曲成绩与星星、积分、成就和连续练习天数。</li>
+    <li><strong>练习时长记录：</strong>每一次练习的开始时间、持续时间，以及练习的是哪一节课或哪一首歌。用来在"进度"页显示练习时长和每周图表。</li>
+    <li><strong>设置：</strong>主题、语言、音量等偏好设置。</li>
   </ul>
-  <p><strong>自动收集的信息：</strong></p>
-  <ul>
-    <li><strong>本地进度数据：</strong>练习记录、课程完成状态、歌曲分数、成就状态及设置存储于<em>您的设备本地</em>（使用 Hive 数据库）。除非您登录账号，否则这些数据不会离开您的设备。</li>
-    <li><strong>麦克风音频（仅用于音高检测）：</strong>使用音高检测功能时，本应用会实时采集麦克风音频以检测音符。<strong>音频完全在设备本地处理，绝不录制、存储或上传。</strong></li>
-  </ul>
+  <p>这些数据绝不会发送给我们或任何其他人。</p>
 
-  <h2>3. 我们如何使用您的信息</h2>
-  <ul>
-    <li>在各次应用使用之间保存和恢复您的进度（本地存储）。</li>
-    <li>登录后跨设备同步您的进度（通过 Firestore 云端存储）。</li>
-    <li>若您选择加入，在应用内排行榜显示您的名称。</li>
-    <li>实时检测音高——处理完全在您的设备上进行。</li>
-  </ul>
+  <h2>3. 麦克风</h2>
+  <p>麦克风<strong>只在您使用"音准检测"功能时</strong>使用，用来实时识别您弹奏的音。声音在您的设备上实时分析，<strong>绝不录音、存储或发送</strong>。本应用的其他地方都不会使用麦克风。</p>
 
   <h2>4. 数据共享</h2>
-  <p>我们<strong>不会出售、出租或共享</strong>您的个人数据给第三方，除了：</p>
+  <p>我们<strong>不会出售、出租或共享</strong>任何数据，我们自己也不会收到任何数据。本应用没有广告、没有分析工具，也没有崩溃报告服务。</p>
+  <p>若您选择为本应用评分，评分窗口由 Google Play 提供，并受 Google 隐私政策约束。</p>
+
+  <h2>5. Android 系统备份</h2>
+  <p>若您在设备设置中开启了备份，Android 可能会把本应用的数据备份到<strong>您自己的 Google 账号</strong>，并在您重新安装或换新手机时恢复。这是 Android 系统的功能，由您的设备设置控制；备份属于您的 Google 账号，<strong>我们无法访问</strong>。</p>
+
+  <h2>6. 数据保留与删除</h2>
+  <p>您的数据会一直留在设备上，直到您删除为止。您随时可以在设备设置中清除本应用的数据，或卸载本应用来删除数据。Android 备份可以在设备的备份设置和您的 Google 账号中管理或删除。</p>
+
+  <h2>7. 儿童隐私</h2>
+  <p>Piano Master 适合所有年龄（包括儿童）使用。由于本应用不会向任何人收集个人信息，因此也不会收集儿童的个人信息。</p>
+
+  <h2>8. 权限说明</h2>
   <ul>
-    <li><strong>Google Firebase：</strong>Authentication 和 Firestore 服务（仅在您登录时使用）。Firebase 受 Google 隐私政策约束。</li>
+    <li><strong>RECORD_AUDIO／麦克风：</strong>仅用于实时音准检测（如上所述），声音绝不存储。</li>
+    <li><strong>INTERNET：</strong>仅用于打开您点击的外部链接（例如本隐私政策）。本应用不会上传您的任何数据。</li>
+    <li><strong>WAKE_LOCK：</strong>练习时让屏幕保持开启。</li>
+    <li><strong>VIBRATE：</strong>可选的振动反馈。</li>
   </ul>
 
-  <h2>5. 数据保留与删除</h2>
-  <p>本地数据存储在您的设备上，可通过卸载应用或在设备设置中清除应用数据来删除。</p>
-  <p>云端数据（若已登录）可通过联系 <a href="mailto:privacy@example.com">privacy@example.com</a> 申请删除。我们将在 30 天内处理删除请求。</p>
+  <h2>9. 安全性</h2>
+  <p>您的数据存放在设备上本应用的私有存储空间，其他应用无法访问。</p>
 
-  <h2>6. 儿童隐私</h2>
-  <p>Piano Master 的分级为"所有人（3岁以上）"，我们不会刻意收集 13 岁以下儿童的个人信息。若家长或监护人认为其子女向我们提供了个人信息，请联系我们。</p>
+  <h2>10. 政策变更</h2>
+  <p>若本应用处理数据的方式有所改变，我们会在变更生效前更新本隐私政策及生效日期。</p>
 
-  <h2>7. 权限说明</h2>
-  <ul>
-    <li><strong>RECORD_AUDIO / 麦克风：</strong>仅用于实时音高检测，音频绝不存储。</li>
-    <li><strong>INTERNET：</strong>Google 登录及 Firestore 同步（可选功能）所需。</li>
-    <li><strong>WAKE_LOCK：</strong>练习时防止屏幕自动关闭。</li>
-    <li><strong>VIBRATE：</strong>按键时的震动反馈（可选）。</li>
-  </ul>
-
-  <h2>8. 安全性</h2>
-  <p>所有云端数据均通过 HTTPS 传输，并存储在采用行业标准安全措施的 Google Firebase 中。本地数据存储在应用的私有沙盒中，其他应用无法访问。</p>
-
-  <h2>9. 政策变更</h2>
-  <p>我们可能会不定期更新本隐私政策。更新后的政策将在应用内和我们的网站上公告。继续使用本应用即表示接受更新后的政策。</p>
-
-  <h2>10. 联系我们</h2>
-  <p>如有任何隐私相关问题或请求，请联系：<br>
-  <a href="mailto:privacy@example.com">privacy@example.com</a></p>
+  <h2>11. 联系我们</h2>
+  <p>如有任何隐私相关问题，请联系：<br>
+  <a href="mailto:caseyhuang6666@gmail.com">caseyhuang6666@gmail.com</a></p>
 </div>
 
 <footer>
   &copy; 2026 Piano Master &nbsp;·&nbsp;
-  <a href="mailto:privacy@example.com">privacy@example.com</a>
+  <a href="mailto:caseyhuang6666@gmail.com">caseyhuang6666@gmail.com</a>
 </footer>
 
 <script>
